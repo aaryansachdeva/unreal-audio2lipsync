@@ -75,7 +75,7 @@ Audio2Lipsync/
 
 ### 1. Get a trained model
 
-Download from the Hugging Face release (link once uploaded), OR train your own:
+Download `best.pt` from the Hugging Face release at [fotonlabs/unreal-audio2lipsync](https://huggingface.co/fotonlabs/unreal-audio2lipsync) and drop it into a local `checkpoints/` directory, OR train your own:
 
 ```bash
 # Prepare training data from iPhone Live Link Face recordings
